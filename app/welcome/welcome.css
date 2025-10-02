@@ -1,0 +1,103 @@
+/* Welcome component styles */
+
+.welcome-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 4rem;
+    padding-bottom: 1.6rem;
+    min-height: 100vh;
+}
+
+.welcome-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+    min-height: 0;
+}
+
+.welcome-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.4rem;
+}
+
+.welcome-logo-wrapper {
+    width: 50rem;
+    max-width: 100vw;
+    padding: 1.6rem;
+}
+
+.welcome-logo-light,
+.welcome-logo-dark {
+    display: block;
+    width: 100%;
+}
+
+.welcome-logo-dark {
+    display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+    .welcome-logo-light {
+        display: none;
+    }
+
+    .welcome-logo-dark {
+        display: block;
+    }
+}
+
+.welcome-content {
+    max-width: 30rem;
+    width: 100%;
+    padding: 0 1.6rem;
+}
+
+.welcome-nav {
+    border-radius: 2.4rem;
+    border: 0.1rem solid var(--border-color);
+    padding: 2.4rem;
+}
+
+.welcome-nav-title {
+    line-height: 1.5;
+    color: var(--text-light);
+    text-align: center;
+    margin-bottom: 1.6rem;
+}
+
+.welcome-nav-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.welcome-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1.2rem;
+    line-height: 1.5;
+    color: var(--primary-color);
+    transition: var(--transition-fast);
+    border-radius: var(--radius-md);
+}
+
+.welcome-nav-link:hover {
+    text-decoration: underline;
+    background-color: var(--bg-secondary);
+}
+
+.welcome-icon {
+    stroke: var(--text-light);
+    transition: var(--transition-fast);
+}
+
+.welcome-nav-link:hover .welcome-icon {
+    stroke: var(--primary-color);
+}
+

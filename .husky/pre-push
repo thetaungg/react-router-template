@@ -1,0 +1,21 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "Running pre-push checks..."
+
+# Run linting
+echo "Checking for linting errors..."
+pnpm run lint || {
+    echo "❌ Linting failed. Please fix the errors before pushing."
+    exit 1
+}
+
+# Check formatting
+echo "Checking code formatting..."
+pnpm run format:check || {
+    echo "❌ Code formatting check failed. Run 'pnpm run format' to fix."
+    exit 1
+}
+
+echo "✅ All pre-push checks passed!"
+
