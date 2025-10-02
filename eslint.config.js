@@ -46,6 +46,7 @@ export default [
         },
         rules: {
             // TypeScript Rules
+            'no-unused-vars': 'off', // Disable base rule as it can report incorrect errors
             '@typescript-eslint/no-unused-vars': [
                 'error',
                 {
@@ -106,4 +107,3 @@ export default [
         ],
     },
 ];
-

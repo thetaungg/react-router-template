@@ -48,22 +48,22 @@ The app should now be running at `http://localhost:5173`
 
 ### Code Quality
 
--   ✅ **ESLint** - Strict linting with TypeScript, React, and accessibility rules
--   ✅ **Prettier** - Code formatting with 4-space indentation, single quotes
--   ✅ **EditorConfig** - Consistent editor settings
--   ✅ **Husky** - Git hooks for pre-push checks
+- ✅ **ESLint** - Strict linting with TypeScript, React, and accessibility rules
+- ✅ **Prettier** - Code formatting with 4-space indentation, single quotes
+- ✅ **EditorConfig** - Consistent editor settings
+- ✅ **Husky** - Git hooks for pre-push checks
 
 ### Styling
 
--   ✅ **CSS/SCSS** - Pure CSS with SCSS support (no Tailwind)
--   ✅ **CSS Variables** - Comprehensive design system in `app/styles/variables.css`
--   ✅ **Global Styles** - Reset and base styles in `app/styles/global.css`
--   ✅ **rem-based sizing** - Base font size: 10px (1rem = 10px)
+- ✅ **CSS/SCSS** - Pure CSS with SCSS support (no Tailwind)
+- ✅ **CSS Variables** - Comprehensive design system in `app/styles/variables.css`
+- ✅ **Global Styles** - Reset and base styles in `app/styles/global.css`
+- ✅ **rem-based sizing** - Base font size: 10px (1rem = 10px)
 
 ### React Router
 
--   ✅ **Static Pre-rendering** - Configured in `react-router.config.ts`
--   ✅ **Type-safe Routes** - Automatic route type generation
+- ✅ **Static Pre-rendering** - Configured in `react-router.config.ts`
+- ✅ **Type-safe Routes** - Automatic route type generation
 
 ## 🎯 Next Steps
 
@@ -73,10 +73,10 @@ The app should now be running at `http://localhost:5173`
 
 ## 📝 Notes
 
--   The pre-push git hook will automatically run linting and formatting checks before every push
--   All files use 4-space indentation (configured in Prettier and EditorConfig)
--   CSS uses rem units with 10px base (1rem = 10px for easy calculations)
--   Tailwind CSS has been completely removed from the project
+- The pre-push git hook will automatically run linting and formatting checks before every push
+- All files use 4-space indentation (configured in Prettier and EditorConfig)
+- CSS uses rem units with 10px base (1rem = 10px for easy calculations)
+- Tailwind CSS has been completely removed from the project
 
 ## 🛠️ Troubleshooting
 
@@ -106,8 +106,7 @@ pnpm run format
 
 ## 📚 Additional Resources
 
--   [React Router Documentation](https://reactrouter.com)
--   [ESLint Configuration](./eslint.config.js)
--   [Prettier Configuration](./.prettierrc)
--   [EditorConfig](./.editorconfig)
-
+- [React Router Documentation](https://reactrouter.com)
+- [ESLint Configuration](./eslint.config.js)
+- [Prettier Configuration](./.prettierrc)
+- [EditorConfig](./.editorconfig)

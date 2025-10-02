@@ -1,5 +1,6 @@
 import './styles/global.css';
 
+import type * as React from 'react';
 import {
     isRouteErrorResponse,
     Links,
